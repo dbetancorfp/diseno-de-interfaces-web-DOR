@@ -4,13 +4,11 @@ icon: lucide/book-open
 
 # Diseño de Interfaces Web (DOR)
 
-Libro de resúmenes de estudio del módulo **Diseño de Interfaces Web** (diseño, estilos,
-multimedia, interactividad, accesibilidad y usabilidad) del segundo curso del CFGS
-**Desarrollo de Aplicaciones Web**.
+Libro de resúmenes de estudio sobre **Diseño de Interfaces Web**: diseño, estilos,
+multimedia, interactividad, accesibilidad y usabilidad.
 
-Cada unidad recoge un resumen extenso y didáctico elaborado a partir del material
-de teoría del módulo (`01 - TEORIA`), estructurado según los contenidos propios de
-cada unidad.
+Cada unidad recoge un resumen extenso y didáctico, estructurado según los contenidos
+propios de la unidad.
 
 ## Unidades
 

@@ -1,7 +1,7 @@
 [project]
 site_url = "https://dbetancorfp.github.io/diseno-de-interfaces-web-DOR/"
 site_name = "Diseño de Interfaces Web (DOR)"
-site_description = "Libro de resúmenes por unidad del módulo DOR (diseño, estilos, multimedia, accesibilidad y usabilidad web), 2º DAW."
+site_description = "Libro de resúmenes por unidad sobre diseño de interfaces web: diseño, estilos, multimedia, interactividad, accesibilidad y usabilidad."
 # site_author = "Your name"
 
 # copyright = "Copyright &copy; 2026 Your name"
