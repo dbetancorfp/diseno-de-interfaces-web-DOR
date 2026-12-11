@@ -1,0 +1,52 @@
+# Bibliografía y fuentes
+
+Materiales utilizados para elaborar los resúmenes de las unidades, citados según las normas APA (https://normas-apa.org/). Las obras comunes a varias unidades aparecen una sola vez.
+
+- *Animación web* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Audio* [Diapositivas del módulo Diseño de Interfaces Web]. (s. f.).
+- *Audio: formatos de sonido, contenedores y conversión* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- Bootstrap. (s. f.). *Introducción a Bootstrap 5* [Documentación en línea].
+- Bootstrap. (s. f.). *Rejilla (grid) de Bootstrap 5* [Documentación en línea].
+- *Diseño de interfaces web: accesibilidad web* (DIW02) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Diseño de interfaces web: animaciones* (DIW07) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Diseño de interfaces web: contenido interactivo* (DIW08) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Diseño de interfaces web: estilos* (DIW04) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Diseño de interfaces web: multimedia* (DIW05) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Diseño de interfaces web: planificación de interfaces gráficas* (DIW01) [Apuntes del módulo Diseño de Interfaces Web]. (2013).
+- *Diseño de interfaces web: usabilidad* (DIW03) [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Django y SASS* [Material de apoyo del módulo Diseño de Interfaces Web]. (s. f.).
+- *Ejercicio: rejillas de Bootstrap* [Enunciado de práctica del módulo Diseño de Interfaces Web]. (s. f.).
+- Google. (s. f.). *Guía de optimización en buscadores (SEO) para principiantes* [Documentación en línea].
+- *Imágenes vectoriales* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Imágenes: conceptos básicos* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Imágenes: formatos* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Imágenes: HTML, CSS y JavaScript* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- *Licencias* [Diapositivas del módulo Diseño de Interfaces Web]. (s. f.).
+- MDN Web Docs. (s. f.). *Contenido de vídeo y audio* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *CSS para imprimir* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Diseño adaptable (responsive)* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *El elemento audio* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *El elemento video* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Hojas de estilo alternativas* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Introducción a los eventos* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Pruebas en distintos navegadores* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Reproducción automática (autoplay) de medios* [Documentación en línea]. Mozilla.
+- MDN Web Docs. (s. f.). *Tipos y formatos de imagen* [Documentación en línea]. Mozilla.
+- *Metadatos* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- Nielsen Norman Group. (s. f.). *10 heurísticas de usabilidad* [Artículo en línea].
+- Nielsen Norman Group. (s. f.). *Reconocimiento frente a recuerdo* [Artículo en línea].
+- Nielsen Norman Group. (s. f.). *Test de usabilidad 101* [Artículo en línea].
+- *Planificación de interfaces gráficas* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- Sass. (s. f.). *Funciones* [Documentación en línea].
+- Sass. (s. f.). *Guía básica de Sass* [Documentación en línea].
+- *Síntesis: Diseño de interfaces web (muestra)* [Capítulo de muestra]. (2019). Editorial Síntesis.
+- Tailwind CSS. (s. f.). *Clases de utilidad* [Documentación en línea].
+- Tailwind CSS. (s. f.). *Diseño responsive* [Documentación en línea].
+- *Vídeo* [Diapositivas del módulo Diseño de Interfaces Web]. (s. f.).
+- *Vídeo: conceptos básicos, formatos y edición* [Apuntes del módulo Diseño de Interfaces Web]. (s. f.).
+- W3C Web Accessibility Initiative. (s. f.). *Comprobaciones sencillas: una primera revisión de accesibilidad web* [Documentación en línea].
+- W3C Web Accessibility Initiative. (s. f.). *Introducción a la accesibilidad web* [Documentación en línea].
+- W3C Web Accessibility Initiative. (s. f.). *Novedades de WCAG 2.2* [Documentación en línea].
+- W3C Web Accessibility Initiative. (s. f.). *Resumen de WCAG* [Documentación en línea].
+- W3C. (s. f.). *Manual del validador CSS* [Documentación en línea].
+- web.dev. (s. f.). *Por qué importa la velocidad* [Artículo en línea]. Google.

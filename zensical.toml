@@ -1,14 +1,10 @@
 [project]
 site_url = "https://dbetancorfp.github.io/diseno-de-interfaces-web-DOR/"
-site_name = "Diseño de Interfaces Web (DOR) · 2º DAW"
+site_name = "Diseño de Interfaces Web (DOR)"
 site_description = "Libro de resúmenes por unidad del módulo DOR (diseño, estilos, multimedia, accesibilidad y usabilidad web), 2º DAW."
 # site_author = "Your name"
 
 # copyright = "Copyright &copy; 2026 Your name"
-
-repo_url = "https://github.com/dbetancorfp/diseno-de-interfaces-web-DOR"
-repo_name = "dbetancorfp/diseno-de-interfaces-web-DOR"
-edit_uri = "edit/main/docs/"
 
 nav = [
   { "Inicio" = "index.md" },
@@ -18,9 +14,10 @@ nav = [
   { "UT4 · Integración de contenido interactivo" = "ud04.md" },
   { "UT5 · Diseño de webs accesibles" = "ud05.md" },
   { "UT6 · Implementación de la usabilidad en la web" = "ud06.md" },
+  { "Bibliografía y fuentes" = "bibliografia.md" },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
